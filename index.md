@@ -28,6 +28,8 @@ If you turn on website icons, KeyHolders may connect directly to the relevant we
 
 KeyHolders checks for weak and reused passwords on the device. Diagnostics use coarse failure categories and duration ranges. You can review and choose to export a diagnostic report. The app does not automatically upload it. If you choose to share a report or contact support, the recipient can see the information you include. Keep your vault contents and recovery keys out of support messages.
 
+If you configure an Ollama or LM Studio endpoint for review suggestions, KeyHolders shows the request for your approval before each send. The request includes the model name, password review categories and broad count ranges. It excludes individual entries, website addresses, usernames and passwords. An HTTPS endpoint you choose can see the summary, your connection information and the access token you supplied for that endpoint. The endpoint operator controls whether it retains these requests. A loopback endpoint runs on the same device.
+
 ## Retention and deletion
 
 Vault data stays on your device until you remove the vault or clear the app's data. Items moved to the trash may remain recoverable. You can clear the app's local data in Android Settings. Removing a local vault or clearing app data does not remove separately exported files, other devices' copies, or data in your chosen sync or backup storage. Manage those copies separately through the devices, storage providers and backup locations you use.
@@ -36,6 +38,6 @@ If you contact the developer about privacy, your message and contact details are
 
 ## Privacy contact
 
-Use the developer contact listed for KeyHolders Password Manager on Google Play for privacy questions and requests.
+Contact zillachan@gmail.com for privacy questions and requests.
 
 
